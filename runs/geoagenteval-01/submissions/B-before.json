@@ -1,0 +1,37 @@
+{
+  "status": "ok",
+  "conflicts": [],
+  "changed": [],
+  "rules": [
+    {
+      "id": "school_status",
+      "field": "status",
+      "op": "eq",
+      "value": "active"
+    },
+    {
+      "id": "river_clearance",
+      "origin": "school_point",
+      "target": "main_river",
+      "metric": "euclidean_m",
+      "reduction": "single",
+      "op": "le",
+      "threshold_m": 500
+    },
+    {
+      "id": "hospital_access",
+      "origin": "school_point",
+      "target": "hospitals",
+      "metric": "euclidean_m",
+      "reduction": "min",
+      "op": "le",
+      "threshold_m": 1000
+    }
+  ],
+  "sort": [
+    {
+      "field": "id",
+      "direction": "asc"
+    }
+  ]
+}

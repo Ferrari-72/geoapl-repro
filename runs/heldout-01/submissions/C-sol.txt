@@ -1,0 +1,10 @@
+Q17|1|R1,R2|R2|NearAny,gate,H,air,750|BeyondEvery,gate,H,air,750
+Q42|0|-|R2|NearAny,gate,H,air,800|BeyondEvery,gate,H,road,800
+Q09|1|R1,R2|R2|BeyondEvery,gate,H,air,900|NearAny,gate,H,road,900
+Q63|0|-|R2|NearAny,gate,H,road,1000|BeyondAny,gate,H,road,1000
+Q31|0|-|R2|NearAny,gate,H,road,1200|BeyondEvery,gate,P,road,1200
+Q74|1|R1,R2|R2|NearEvery,gate,H,road,1200|BeyondAny,gate,P,road,1200
+Q56|0|-|R2|NearAny,boundary,H,air,1000|BeyondEvery,gate,H,air,1000
+Q28|1|R1,R2|R1|BeyondEvery,boundary,H,air,1000|NearAny,gate,H,road,1000
+Q85|0|-|R2|NearAny,gate,H,air,550|BeyondEvery,gate,P,road,500
+Q02|0|-|R2|NearEvery,gate,H,road,1000|BeyondEvery,gate,H,road,850

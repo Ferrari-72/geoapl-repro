@@ -1,0 +1,7 @@
+组合可复用空间模式。规则元组为 [scope,pattern,origin,group,metric,threshold_m]，scope 为 both、N、S。可用模式 NearAny（min le）、NearEvery（max le）、BeyondEvery（min gt）、BeyondAny（max gt）。组合器可检查同分支内的距离上下界。
+这是一道 GIS 工作流修订题。gate 指入口，boundary 指地块边界。H 是医院全集，P 是非空真子集（24 小时医院）。air 为直线距离，road 为道路距离，全部用米。对同一医院而言，边界最短 air <= 入口 air <= 入口 road。同一候选可由不同医院满足不同存在性要求。共用规则在每个分支内与本区规则取 AND。阈值符号含 le（<=）、gt（>）。min、max 表示对指定医院集合的最小、最大值。
+依赖图：每条规则接入其 scope 对应的分支筛选器 `select_N`、`select_S` 或两者。select_N 产出 `map_N`、`table_N`；select_S 产出 `map_S`、`table_S`。两张表进入 `report`。列出需要重新验证的下游节点。变更导致停用的分支也要使旧成果失效。若一个分支有冲突，找出一个最小的互斥规则集合。
+只用单个 JSON 对象提交。字段为 rules（R1 至 R6 组成的对象，每个值是规则元组），changed（被修改或新增规则 ID 数组），invalidated（影响的下游节点 ID 数组），branch_conflicts（N 和 S 各一个规则 ID 数组，相容时为空），global_status（ok 或 conflict）。
+
+已有一个选址工作流。北区和南区各自筛选候选，两个分支取并集。只要至少一个分支在规则逻辑上相容，整个工作流就可执行。以下是旧规则。R1 共用：距每一家医院 H 的道路距离都不超过 1500 m。R2 北区：距每一家 24 小时医院 P 的道路距离均超过 900 m。R3 南区：距至少一家 24 小时医院 P 的道路距离不超过 900 m。R2、R3 原本共用一个量测。R4 北区：距至少一家医院 H 的直线距离不超过 900 m。R5 南区：距至少一家医院 H 的道路距离不超过 1100 m。R6 共用：距至少一家医院 H 的直线距离超过 1000 m。未特别说明的量测点是入口。
+用户修订：只替换 R2 的量测。改为地块边界到每一家 24 小时医院 P 的直线最短距离都超过 900 m。

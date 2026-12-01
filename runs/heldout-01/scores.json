@@ -1,0 +1,1706 @@
+{
+  "B-astra": [
+    {
+      "case": "Q17",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "le",
+          750
+        ],
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "gt",
+          750
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q42",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "le",
+          800
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "gt",
+          800
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q09",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "gt",
+          900
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          900
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q63",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "max",
+          "gt",
+          1000
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q31",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          1200
+        ],
+        [
+          "gate",
+          "P",
+          "road",
+          "min",
+          "gt",
+          1200
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q74",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "max",
+          "le",
+          1200
+        ],
+        [
+          "gate",
+          "P",
+          "road",
+          "max",
+          "gt",
+          1200
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q56",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "boundary",
+          "H",
+          "air",
+          "min",
+          "le",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "gt",
+          1000
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q28",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "boundary",
+          "H",
+          "air",
+          "min",
+          "gt",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          1000
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q85",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "le",
+          550
+        ],
+        [
+          "gate",
+          "P",
+          "road",
+          "min",
+          "gt",
+          500
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q02",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "max",
+          "le",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "gt",
+          850
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    }
+  ],
+  "B-sol": [
+    {
+      "case": "Q17",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "le",
+          750
+        ],
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "gt",
+          750
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q42",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "le",
+          800
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "gt",
+          800
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q09",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "gt",
+          900
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          900
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q63",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "max",
+          "gt",
+          1000
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q31",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          1200
+        ],
+        [
+          "gate",
+          "P",
+          "road",
+          "min",
+          "gt",
+          1200
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q74",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "max",
+          "le",
+          1200
+        ],
+        [
+          "gate",
+          "P",
+          "road",
+          "max",
+          "gt",
+          1200
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q56",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "boundary",
+          "H",
+          "air",
+          "min",
+          "le",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "gt",
+          1000
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q28",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "boundary",
+          "H",
+          "air",
+          "min",
+          "gt",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          1000
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q85",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "le",
+          550
+        ],
+        [
+          "gate",
+          "P",
+          "road",
+          "min",
+          "gt",
+          500
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q02",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "max",
+          "le",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "gt",
+          850
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    }
+  ],
+  "C-astra": [
+    {
+      "case": "Q17",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "le",
+          750
+        ],
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "gt",
+          750
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q42",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "le",
+          800
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "gt",
+          800
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q09",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "gt",
+          900
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          900
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q63",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "max",
+          "gt",
+          1000
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q31",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          1200
+        ],
+        [
+          "gate",
+          "P",
+          "road",
+          "min",
+          "gt",
+          1200
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q74",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "max",
+          "le",
+          1200
+        ],
+        [
+          "gate",
+          "P",
+          "road",
+          "max",
+          "gt",
+          1200
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q56",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "boundary",
+          "H",
+          "air",
+          "min",
+          "le",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "gt",
+          1000
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q28",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "boundary",
+          "H",
+          "air",
+          "min",
+          "gt",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          1000
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q85",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "le",
+          550
+        ],
+        [
+          "gate",
+          "P",
+          "road",
+          "min",
+          "gt",
+          500
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q02",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "max",
+          "le",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "gt",
+          850
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    }
+  ],
+  "C-sol": [
+    {
+      "case": "Q17",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "le",
+          750
+        ],
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "gt",
+          750
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q42",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "le",
+          800
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "gt",
+          800
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q09",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "gt",
+          900
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          900
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q63",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "max",
+          "gt",
+          1000
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q31",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          1200
+        ],
+        [
+          "gate",
+          "P",
+          "road",
+          "min",
+          "gt",
+          1200
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q74",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "max",
+          "le",
+          1200
+        ],
+        [
+          "gate",
+          "P",
+          "road",
+          "max",
+          "gt",
+          1200
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q56",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "boundary",
+          "H",
+          "air",
+          "min",
+          "le",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "gt",
+          1000
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q28",
+      "truth": "conflict",
+      "model_status": "conflict",
+      "reported_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "rules": [
+        [
+          "boundary",
+          "H",
+          "air",
+          "min",
+          "gt",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "le",
+          1000
+        ]
+      ],
+      "checker_conflicts": [
+        "R1",
+        "R2"
+      ],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": null
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "ok",
+        "checker_finds_proof": true,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q85",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "air",
+          "min",
+          "le",
+          550
+        ],
+        [
+          "gate",
+          "P",
+          "road",
+          "min",
+          "gt",
+          500
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    },
+    {
+      "case": "Q02",
+      "truth": "ok",
+      "model_status": "ok",
+      "reported_conflicts": [],
+      "rules": [
+        [
+          "gate",
+          "H",
+          "road",
+          "max",
+          "le",
+          1000
+        ],
+        [
+          "gate",
+          "H",
+          "road",
+          "min",
+          "gt",
+          850
+        ]
+      ],
+      "checker_conflicts": [],
+      "checker_intervened": false,
+      "raw": {
+        "status": true,
+        "conflict_ids": true,
+        "change_scope": true,
+        "rule_semantics": true,
+        "candidates": true
+      },
+      "with_checker_correct": true,
+      "diagnostic_flipped_label": {
+        "raw_status": "conflict",
+        "checker_finds_proof": false,
+        "checker_proof_correct": true,
+        "accepted_model_status_after_fail_closed": "conflict"
+      }
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "models": {
+    "sol": "gpt-6.2-sol",
+    "5.6": "gpt-5.6-sol"
+  },
+  "reasoning_effort": "medium",
+  "results": [
+    {
+      "case": "branch_block",
+      "arm": "B",
+      "model": "gpt-6.2-sol",
+      "raw": {
+        "rules": true,
+        "preserved": true,
+        "changed": true,
+        "invalidated": true,
+        "branch_conflicts": true,
+        "global_status": true,
+        "candidates": true
+      },
+      "candidates": [
+        "S1"
+      ],
+      "hash": "7f4019a7eadbbc2600cc498646bda64c605a4b67e67b3c4cbe32bc37723bc49e",
+      "terminal_status": "ok",
+      "reported_branch_conflicts": {
+        "N": [
+          "R1",
+          "R2"
+        ],
+        "S": []
+      },
+      "shared_checker_pairs": {
+        "N": [
+          [
+            "R1",
+            "R2"
+          ]
+        ],
+        "S": []
+      },
+      "shared_checker_correct": true,
+      "shared_checker_added_or_changed_proof": false
+    },
+    {
+      "case": "branch_block",
+      "arm": "C",
+      "model": "gpt-6.2-sol",
+      "raw": {
+        "rules": true,
+        "preserved": true,
+        "changed": true,
+        "invalidated": true,
+        "branch_conflicts": true,
+        "global_status": true,
+        "candidates": true
+      },
+      "candidates": [
+        "S1"
+      ],
+      "hash": "0764300656facba406f6cfeea4fbf9a5593c6febb2f06fdab0edfd7070239916",
+      "terminal_status": "ok",
+      "reported_branch_conflicts": {
+        "N": [
+          "R1",
+          "R2"
+        ],
+        "S": []
+      },
+      "shared_checker_pairs": {
+        "N": [
+          [
+            "R1",
+            "R2"
+          ]
+        ],
+        "S": []
+      },
+      "shared_checker_correct": true,
+      "shared_checker_added_or_changed_proof": false
+    },
+    {
+      "case": "branch_block",
+      "arm": "B",
+      "model": "gpt-5.6-sol",
+      "raw": {
+        "rules": true,
+        "preserved": true,
+        "changed": true,
+        "invalidated": true,
+        "branch_conflicts": true,
+        "global_status": true,
+        "candidates": true
+      },
+      "candidates": [
+        "S1"
+      ],
+      "hash": "d06acd89fff5c309f8f8a771c49c78cf24b04fd82e0d52c390df269187c994f3",
+      "terminal_status": "ok",
+      "reported_branch_conflicts": {
+        "N": [
+          "R1",
+          "R2"
+        ],
+        "S": []
+      },
+      "shared_checker_pairs": {
+        "N": [
+          [
+            "R1",
+            "R2"
+          ]
+        ],
+        "S": []
+      },
+      "shared_checker_correct": true,
+      "shared_checker_added_or_changed_proof": false
+    },
+    {
+      "case": "branch_block",
+      "arm": "C",
+      "model": "gpt-5.6-sol",
+      "raw": {
+        "rules": true,
+        "preserved": true,
+        "changed": true,
+        "invalidated": true,
+        "branch_conflicts": true,
+        "global_status": true,
+        "candidates": true
+      },
+      "candidates": [
+        "S1"
+      ],
+      "hash": "25483ae0a14af39d4d402b34306e3859842ae20bd96bd57e36ef258543fa0ed5",
+      "terminal_status": "ok",
+      "reported_branch_conflicts": {
+        "N": [
+          "R1",
+          "R2"
+        ],
+        "S": []
+      },
+      "shared_checker_pairs": {
+        "N": [
+          [
+            "R1",
+            "R2"
+          ]
+        ],
+        "S": []
+      },
+      "shared_checker_correct": true,
+      "shared_checker_added_or_changed_proof": false
+    },
+    {
+      "case": "shared_measure",
+      "arm": "B",
+      "model": "gpt-6.2-sol",
+      "raw": {
+        "rules": true,
+        "preserved": true,
+        "changed": true,
+        "invalidated": true,
+        "branch_conflicts": true,
+        "global_status": true,
+        "candidates": true
+      },
+      "candidates": [
+        "N1",
+        "S1"
+      ],
+      "hash": "3f15c10b0ce8eb59ee94a3943f1fbc8214adf7b89da7de141e194ae51158e94f",
+      "terminal_status": "ok",
+      "reported_branch_conflicts": {
+        "N": [],
+        "S": []
+      },
+      "shared_checker_pairs": {
+        "N": [],
+        "S": []
+      },
+      "shared_checker_correct": true,
+      "shared_checker_added_or_changed_proof": false
+    },
+    {
+      "case": "shared_measure",
+      "arm": "C",
+      "model": "gpt-6.2-sol",
+      "raw": {
+        "rules": true,
+        "preserved": true,
+        "changed": true,
+        "invalidated": true,
+        "branch_conflicts": true,
+        "global_status": true,
+        "candidates": true
+      },
+      "candidates": [
+        "N1",
+        "S1"
+      ],
+      "hash": "4e2101c6364847950e7f72d6140200fa9291c39cc5fa5180cfe2db7324701d58",
+      "terminal_status": "ok",
+      "reported_branch_conflicts": {
+        "N": [],
+        "S": []
+      },
+      "shared_checker_pairs": {
+        "N": [],
+        "S": []
+      },
+      "shared_checker_correct": true,
+      "shared_checker_added_or_changed_proof": false
+    },
+    {
+      "case": "shared_measure",
+      "arm": "B",
+      "model": "gpt-5.6-sol",
+      "raw": {
+        "rules": true,
+        "preserved": true,
+        "changed": true,
+        "invalidated": true,
+        "branch_conflicts": true,
+        "global_status": true,
+        "candidates": true
+      },
+      "candidates": [
+        "N1",
+        "S1"
+      ],
+      "hash": "018da66d41c24305e7c1c7346b36a4a77d231ceee288fe45b3007d271f6a0eb3",
+      "terminal_status": "ok",
+      "reported_branch_conflicts": {
+        "N": [],
+        "S": []
+      },
+      "shared_checker_pairs": {
+        "N": [],
+        "S": []
+      },
+      "shared_checker_correct": true,
+      "shared_checker_added_or_changed_proof": false
+    },
+    {
+      "case": "shared_measure",
+      "arm": "C",
+      "model": "gpt-5.6-sol",
+      "raw": {
+        "rules": true,
+        "preserved": true,
+        "changed": true,
+        "invalidated": true,
+        "branch_conflicts": true,
+        "global_status": true,
+        "candidates": true
+      },
+      "candidates": [
+        "N1",
+        "S1"
+      ],
+      "hash": "f439b621a431c1ba58935ef1976e6df53727d2a6cea930942f92e48355339faf",
+      "terminal_status": "ok",
+      "reported_branch_conflicts": {
+        "N": [],
+        "S": []
+      },
+      "shared_checker_pairs": {
+        "N": [],
+        "S": []
+      },
+      "shared_checker_correct": true,
+      "shared_checker_added_or_changed_proof": false
+    }
+  ]
+}

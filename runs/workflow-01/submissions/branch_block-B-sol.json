@@ -1,0 +1,75 @@
+{
+  "rules": {
+    "R1": [
+      "both",
+      "gate",
+      "H",
+      "road",
+      "min",
+      "le",
+      900
+    ],
+    "R2": [
+      "N",
+      "gate",
+      "H",
+      "air",
+      "min",
+      "gt",
+      900
+    ],
+    "R3": [
+      "N",
+      "gate",
+      "P",
+      "road",
+      "min",
+      "gt",
+      1100
+    ],
+    "R4": [
+      "S",
+      "gate",
+      "H",
+      "road",
+      "max",
+      "le",
+      1400
+    ],
+    "R5": [
+      "S",
+      "boundary",
+      "H",
+      "air",
+      "min",
+      "gt",
+      700
+    ],
+    "R6": [
+      "both",
+      "gate",
+      "H",
+      "air",
+      "min",
+      "gt",
+      600
+    ]
+  },
+  "changed": [
+    "R2"
+  ],
+  "invalidated": [
+    "select_N",
+    "map_N",
+    "table_N",
+    "report"
+  ],
+  "branch_conflicts": {
+    "N": [
+      "R1",
+      "R2"
+    ],
+    "S": []
+  },
+  "global_status": "ok"
+}

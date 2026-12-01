@@ -1,0 +1,269 @@
+[
+  {
+    "arm": "A",
+    "revision": "before",
+    "submission_sha256": "18be2a64c470535329a6e6b69c39b2c2a014587d103487c529adad353ee3fdd8",
+    "candidates": [
+      "P1",
+      "P2",
+      "P4"
+    ],
+    "checks": {
+      "map": true,
+      "table": true,
+      "report": true,
+      "spatial_semantics": true,
+      "road_preserved": true,
+      "scope": true
+    },
+    "replay_checks": {
+      "map": true,
+      "table": true,
+      "report": true,
+      "spatial_semantics": true,
+      "road_preserved": true,
+      "scope": true
+    },
+    "replay_identical": true,
+    "artifact_sha256": {
+      "map.svg": {
+        "first": "b11bd2055e316b4f4cd8663f8d9a3b3fa06441d6654f6ecc8b0215de8a011784",
+        "replay": "b11bd2055e316b4f4cd8663f8d9a3b3fa06441d6654f6ecc8b0215de8a011784"
+      },
+      "candidates.csv": {
+        "first": "8d3e0e5aa1c158a46adab72d7941bc6629af64336b1d8c91e87965aa5bff6d30",
+        "replay": "8d3e0e5aa1c158a46adab72d7941bc6629af64336b1d8c91e87965aa5bff6d30"
+      },
+      "report.md": {
+        "first": "fe4db114c9a1e4f05d046c896d1c4a64ecc0c5c7b24e5f59474612d6fcc7aeda",
+        "replay": "fe4db114c9a1e4f05d046c896d1c4a64ecc0c5c7b24e5f59474612d6fcc7aeda"
+      },
+      "rules.json": {
+        "first": "d69af926ec246713512868b08d13e8c4a9a595d4fc7c115863378ce3097a6e4e",
+        "replay": "d69af926ec246713512868b08d13e8c4a9a595d4fc7c115863378ce3097a6e4e"
+      }
+    }
+  },
+  {
+    "arm": "B",
+    "revision": "before",
+    "submission_sha256": "97524cbbc3b0bb26fbfad47a4a6516b638b51d817b78112ce3f56f1d560d3582",
+    "candidates": [
+      "P1",
+      "P2",
+      "P4"
+    ],
+    "checks": {
+      "map": true,
+      "table": true,
+      "report": true,
+      "spatial_semantics": true,
+      "road_preserved": true,
+      "scope": true
+    },
+    "replay_checks": {
+      "map": true,
+      "table": true,
+      "report": true,
+      "spatial_semantics": true,
+      "road_preserved": true,
+      "scope": true
+    },
+    "replay_identical": true,
+    "artifact_sha256": {
+      "map.svg": {
+        "first": "b11bd2055e316b4f4cd8663f8d9a3b3fa06441d6654f6ecc8b0215de8a011784",
+        "replay": "b11bd2055e316b4f4cd8663f8d9a3b3fa06441d6654f6ecc8b0215de8a011784"
+      },
+      "candidates.csv": {
+        "first": "8d3e0e5aa1c158a46adab72d7941bc6629af64336b1d8c91e87965aa5bff6d30",
+        "replay": "8d3e0e5aa1c158a46adab72d7941bc6629af64336b1d8c91e87965aa5bff6d30"
+      },
+      "report.md": {
+        "first": "fe4db114c9a1e4f05d046c896d1c4a64ecc0c5c7b24e5f59474612d6fcc7aeda",
+        "replay": "fe4db114c9a1e4f05d046c896d1c4a64ecc0c5c7b24e5f59474612d6fcc7aeda"
+      },
+      "rules.json": {
+        "first": "d69af926ec246713512868b08d13e8c4a9a595d4fc7c115863378ce3097a6e4e",
+        "replay": "d69af926ec246713512868b08d13e8c4a9a595d4fc7c115863378ce3097a6e4e"
+      }
+    }
+  },
+  {
+    "arm": "C",
+    "revision": "before",
+    "submission_sha256": "e436d39b5d4e5a234e9b2639c332108fca6b8b3cd763158ef55cc51d96b10947",
+    "candidates": [
+      "P1",
+      "P2",
+      "P4"
+    ],
+    "checks": {
+      "map": true,
+      "table": true,
+      "report": true,
+      "spatial_semantics": true,
+      "road_preserved": true,
+      "scope": true
+    },
+    "replay_checks": {
+      "map": true,
+      "table": true,
+      "report": true,
+      "spatial_semantics": true,
+      "road_preserved": true,
+      "scope": true
+    },
+    "replay_identical": true,
+    "artifact_sha256": {
+      "map.svg": {
+        "first": "b11bd2055e316b4f4cd8663f8d9a3b3fa06441d6654f6ecc8b0215de8a011784",
+        "replay": "b11bd2055e316b4f4cd8663f8d9a3b3fa06441d6654f6ecc8b0215de8a011784"
+      },
+      "candidates.csv": {
+        "first": "8d3e0e5aa1c158a46adab72d7941bc6629af64336b1d8c91e87965aa5bff6d30",
+        "replay": "8d3e0e5aa1c158a46adab72d7941bc6629af64336b1d8c91e87965aa5bff6d30"
+      },
+      "report.md": {
+        "first": "fe4db114c9a1e4f05d046c896d1c4a64ecc0c5c7b24e5f59474612d6fcc7aeda",
+        "replay": "fe4db114c9a1e4f05d046c896d1c4a64ecc0c5c7b24e5f59474612d6fcc7aeda"
+      },
+      "rules.json": {
+        "first": "d69af926ec246713512868b08d13e8c4a9a595d4fc7c115863378ce3097a6e4e",
+        "replay": "d69af926ec246713512868b08d13e8c4a9a595d4fc7c115863378ce3097a6e4e"
+      }
+    }
+  },
+  {
+    "arm": "A",
+    "revision": "after",
+    "submission_sha256": "6d1c7123bee6a65a8ba38c18df1b343718b73e7281551f44f4cc8183958f42f7",
+    "candidates": [
+      "P2",
+      "P4"
+    ],
+    "checks": {
+      "map": true,
+      "table": true,
+      "report": true,
+      "spatial_semantics": true,
+      "road_preserved": true,
+      "scope": true
+    },
+    "replay_checks": {
+      "map": true,
+      "table": true,
+      "report": true,
+      "spatial_semantics": true,
+      "road_preserved": true,
+      "scope": true
+    },
+    "replay_identical": true,
+    "artifact_sha256": {
+      "map.svg": {
+        "first": "0985f6583942eae49442573337e99b6367e85077532b9e2a5b79f9362f3501a5",
+        "replay": "0985f6583942eae49442573337e99b6367e85077532b9e2a5b79f9362f3501a5"
+      },
+      "candidates.csv": {
+        "first": "6473a6abd693c1bb1e95081022e657bb2fd7b1d257bd5e00c5aa0ff3f6669afc",
+        "replay": "6473a6abd693c1bb1e95081022e657bb2fd7b1d257bd5e00c5aa0ff3f6669afc"
+      },
+      "report.md": {
+        "first": "6121e815e3245e9d06ee175d93e97921f75a1cbd4881edb05b252b824093795b",
+        "replay": "6121e815e3245e9d06ee175d93e97921f75a1cbd4881edb05b252b824093795b"
+      },
+      "rules.json": {
+        "first": "a79f986971e3d3b854f0b9dc2511b6ef622519fa26eeab165aec458b9ff4c229",
+        "replay": "a79f986971e3d3b854f0b9dc2511b6ef622519fa26eeab165aec458b9ff4c229"
+      }
+    }
+  },
+  {
+    "arm": "B",
+    "revision": "after",
+    "submission_sha256": "f845aa59b5b24e9cf46c88967f4dffbc14f2bf5d1c577129e24c0d1f24f67164",
+    "candidates": [
+      "P2",
+      "P4"
+    ],
+    "checks": {
+      "map": true,
+      "table": true,
+      "report": true,
+      "spatial_semantics": true,
+      "road_preserved": true,
+      "scope": true
+    },
+    "replay_checks": {
+      "map": true,
+      "table": true,
+      "report": true,
+      "spatial_semantics": true,
+      "road_preserved": true,
+      "scope": true
+    },
+    "replay_identical": true,
+    "artifact_sha256": {
+      "map.svg": {
+        "first": "0985f6583942eae49442573337e99b6367e85077532b9e2a5b79f9362f3501a5",
+        "replay": "0985f6583942eae49442573337e99b6367e85077532b9e2a5b79f9362f3501a5"
+      },
+      "candidates.csv": {
+        "first": "6473a6abd693c1bb1e95081022e657bb2fd7b1d257bd5e00c5aa0ff3f6669afc",
+        "replay": "6473a6abd693c1bb1e95081022e657bb2fd7b1d257bd5e00c5aa0ff3f6669afc"
+      },
+      "report.md": {
+        "first": "6121e815e3245e9d06ee175d93e97921f75a1cbd4881edb05b252b824093795b",
+        "replay": "6121e815e3245e9d06ee175d93e97921f75a1cbd4881edb05b252b824093795b"
+      },
+      "rules.json": {
+        "first": "a79f986971e3d3b854f0b9dc2511b6ef622519fa26eeab165aec458b9ff4c229",
+        "replay": "a79f986971e3d3b854f0b9dc2511b6ef622519fa26eeab165aec458b9ff4c229"
+      }
+    }
+  },
+  {
+    "arm": "C",
+    "revision": "after",
+    "submission_sha256": "c97a5dd48ba749fe425b5b4385bf0254566c70c903bec2ad982c49e1676c449b",
+    "candidates": [
+      "P2",
+      "P4"
+    ],
+    "checks": {
+      "map": true,
+      "table": true,
+      "report": true,
+      "spatial_semantics": true,
+      "road_preserved": true,
+      "scope": true
+    },
+    "replay_checks": {
+      "map": true,
+      "table": true,
+      "report": true,
+      "spatial_semantics": true,
+      "road_preserved": true,
+      "scope": true
+    },
+    "replay_identical": true,
+    "artifact_sha256": {
+      "map.svg": {
+        "first": "0985f6583942eae49442573337e99b6367e85077532b9e2a5b79f9362f3501a5",
+        "replay": "0985f6583942eae49442573337e99b6367e85077532b9e2a5b79f9362f3501a5"
+      },
+      "candidates.csv": {
+        "first": "6473a6abd693c1bb1e95081022e657bb2fd7b1d257bd5e00c5aa0ff3f6669afc",
+        "replay": "6473a6abd693c1bb1e95081022e657bb2fd7b1d257bd5e00c5aa0ff3f6669afc"
+      },
+      "report.md": {
+        "first": "6121e815e3245e9d06ee175d93e97921f75a1cbd4881edb05b252b824093795b",
+        "replay": "6121e815e3245e9d06ee175d93e97921f75a1cbd4881edb05b252b824093795b"
+      },
+      "rules.json": {
+        "first": "a79f986971e3d3b854f0b9dc2511b6ef622519fa26eeab165aec458b9ff4c229",
+        "replay": "a79f986971e3d3b854f0b9dc2511b6ef622519fa26eeab165aec458b9ff4c229"
+      }
+    }
+  }
+]

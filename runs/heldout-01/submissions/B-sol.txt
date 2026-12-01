@@ -1,0 +1,10 @@
+Q17|1|R1,R2|R2|gate,H,air,min,le,750|gate,H,air,min,gt,750
+Q42|0|-|R2|gate,H,air,min,le,800|gate,H,road,min,gt,800
+Q09|1|R1,R2|R2|gate,H,air,min,gt,900|gate,H,road,min,le,900
+Q63|0|-|R2|gate,H,road,min,le,1000|gate,H,road,max,gt,1000
+Q31|0|-|R2|gate,H,road,min,le,1200|gate,P,road,min,gt,1200
+Q74|1|R1,R2|R2|gate,H,road,max,le,1200|gate,P,road,max,gt,1200
+Q56|0|-|R2|boundary,H,air,min,le,1000|gate,H,air,min,gt,1000
+Q28|1|R1,R2|R1|boundary,H,air,min,gt,1000|gate,H,road,min,le,1000
+Q85|0|-|R2|gate,H,air,min,le,550|gate,P,road,min,gt,500
+Q02|0|-|R2|gate,H,road,max,le,1000|gate,H,road,min,gt,850

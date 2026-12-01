@@ -1,0 +1,305 @@
+{
+  "model_ids": {
+    "A": "gpt-6.2-sol",
+    "B": "gpt-6.2-sol",
+    "C": "gpt-6.2-sol"
+  },
+  "reasoning_effort": "medium",
+  "seed_commit": "3da32ce6eb13dac8e0ac263e1e9830da67b8a56b",
+  "results": [
+    {
+      "arm": "A",
+      "variant": "before",
+      "status": "ok",
+      "declared_conflicts": [],
+      "pattern_conflicts": null,
+      "candidate_ids": {
+        "original": [
+          1,
+          6,
+          7
+        ],
+        "counterexample": [
+          101,
+          102
+        ]
+      },
+      "checks": {
+        "status": true,
+        "conflicts": true,
+        "declared_scope": true,
+        "original_ids": true,
+        "counterexample_ids": true,
+        "normalized_rules": null,
+        "pattern_checker": null
+      }
+    },
+    {
+      "arm": "A",
+      "variant": "replace_1km",
+      "status": "ok",
+      "declared_conflicts": [],
+      "pattern_conflicts": null,
+      "candidate_ids": {
+        "original": [
+          19
+        ],
+        "counterexample": [
+          103,
+          104
+        ]
+      },
+      "checks": {
+        "status": true,
+        "conflicts": true,
+        "declared_scope": true,
+        "original_ids": true,
+        "counterexample_ids": true,
+        "normalized_rules": null,
+        "pattern_checker": null
+      }
+    },
+    {
+      "arm": "A",
+      "variant": "add_1km",
+      "status": "conflict",
+      "declared_conflicts": [
+        "hospital_access",
+        "hospital_new"
+      ],
+      "pattern_conflicts": null,
+      "candidate_ids": {
+        "original": [],
+        "counterexample": []
+      },
+      "checks": {
+        "status": true,
+        "conflicts": true,
+        "declared_scope": true,
+        "original_ids": true,
+        "counterexample_ids": true,
+        "normalized_rules": null,
+        "pattern_checker": null
+      }
+    },
+    {
+      "arm": "A",
+      "variant": "replace_2km",
+      "status": "ok",
+      "declared_conflicts": [],
+      "pattern_conflicts": null,
+      "candidate_ids": {
+        "original": [],
+        "counterexample": [
+          103
+        ]
+      },
+      "checks": {
+        "status": true,
+        "conflicts": true,
+        "declared_scope": true,
+        "original_ids": true,
+        "counterexample_ids": true,
+        "normalized_rules": null,
+        "pattern_checker": null
+      }
+    },
+    {
+      "arm": "B",
+      "variant": "before",
+      "status": "ok",
+      "declared_conflicts": [],
+      "pattern_conflicts": null,
+      "candidate_ids": {
+        "original": [
+          1,
+          6,
+          7
+        ],
+        "counterexample": [
+          101,
+          102
+        ]
+      },
+      "checks": {
+        "status": true,
+        "conflicts": true,
+        "declared_scope": true,
+        "original_ids": true,
+        "counterexample_ids": true,
+        "normalized_rules": true,
+        "pattern_checker": null
+      }
+    },
+    {
+      "arm": "B",
+      "variant": "replace_1km",
+      "status": "ok",
+      "declared_conflicts": [],
+      "pattern_conflicts": null,
+      "candidate_ids": {
+        "original": [
+          19
+        ],
+        "counterexample": [
+          103,
+          104
+        ]
+      },
+      "checks": {
+        "status": true,
+        "conflicts": true,
+        "declared_scope": true,
+        "original_ids": true,
+        "counterexample_ids": true,
+        "normalized_rules": true,
+        "pattern_checker": null
+      }
+    },
+    {
+      "arm": "B",
+      "variant": "add_1km",
+      "status": "conflict",
+      "declared_conflicts": [
+        "hospital_access",
+        "hospital_new"
+      ],
+      "pattern_conflicts": null,
+      "candidate_ids": {
+        "original": [],
+        "counterexample": []
+      },
+      "checks": {
+        "status": true,
+        "conflicts": true,
+        "declared_scope": true,
+        "original_ids": true,
+        "counterexample_ids": true,
+        "normalized_rules": true,
+        "pattern_checker": null
+      }
+    },
+    {
+      "arm": "B",
+      "variant": "replace_2km",
+      "status": "ok",
+      "declared_conflicts": [],
+      "pattern_conflicts": null,
+      "candidate_ids": {
+        "original": [],
+        "counterexample": [
+          103
+        ]
+      },
+      "checks": {
+        "status": true,
+        "conflicts": true,
+        "declared_scope": true,
+        "original_ids": true,
+        "counterexample_ids": true,
+        "normalized_rules": true,
+        "pattern_checker": null
+      }
+    },
+    {
+      "arm": "C",
+      "variant": "before",
+      "status": "ok",
+      "declared_conflicts": [],
+      "pattern_conflicts": [],
+      "candidate_ids": {
+        "original": [
+          1,
+          6,
+          7
+        ],
+        "counterexample": [
+          101,
+          102
+        ]
+      },
+      "checks": {
+        "status": true,
+        "conflicts": true,
+        "declared_scope": true,
+        "original_ids": true,
+        "counterexample_ids": true,
+        "normalized_rules": true,
+        "pattern_checker": true
+      }
+    },
+    {
+      "arm": "C",
+      "variant": "replace_1km",
+      "status": "ok",
+      "declared_conflicts": [],
+      "pattern_conflicts": [],
+      "candidate_ids": {
+        "original": [
+          19
+        ],
+        "counterexample": [
+          103,
+          104
+        ]
+      },
+      "checks": {
+        "status": true,
+        "conflicts": true,
+        "declared_scope": true,
+        "original_ids": true,
+        "counterexample_ids": true,
+        "normalized_rules": true,
+        "pattern_checker": true
+      }
+    },
+    {
+      "arm": "C",
+      "variant": "add_1km",
+      "status": "conflict",
+      "declared_conflicts": [
+        "hospital_access",
+        "hospital_new"
+      ],
+      "pattern_conflicts": [
+        "hospital_access",
+        "hospital_new"
+      ],
+      "candidate_ids": {
+        "original": [],
+        "counterexample": []
+      },
+      "checks": {
+        "status": true,
+        "conflicts": true,
+        "declared_scope": true,
+        "original_ids": true,
+        "counterexample_ids": true,
+        "normalized_rules": true,
+        "pattern_checker": true
+      }
+    },
+    {
+      "arm": "C",
+      "variant": "replace_2km",
+      "status": "ok",
+      "declared_conflicts": [],
+      "pattern_conflicts": [],
+      "candidate_ids": {
+        "original": [],
+        "counterexample": [
+          103
+        ]
+      },
+      "checks": {
+        "status": true,
+        "conflicts": true,
+        "declared_scope": true,
+        "original_ids": true,
+        "counterexample_ids": true,
+        "normalized_rules": true,
+        "pattern_checker": true
+      }
+    }
+  ]
+}

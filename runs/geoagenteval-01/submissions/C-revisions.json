@@ -1,0 +1,126 @@
+{
+  "replace_1km": {
+    "status": "ok",
+    "conflicts": [],
+    "changed": [
+      "hospital_access"
+    ],
+    "instances": [
+      {
+        "id": "hospital_access",
+        "pattern": "BeyondDistanceOfEveryFeature",
+        "parameters": {
+          "origin": "school_point",
+          "target": "hospitals",
+          "metric": "euclidean_m",
+          "threshold_m": 1000
+        }
+      },
+      {
+        "id": "river_clearance",
+        "pattern": "WithinDistanceOfFeature",
+        "parameters": {
+          "origin": "school_point",
+          "target": "main_river",
+          "metric": "euclidean_m",
+          "threshold_m": 500
+        }
+      },
+      {
+        "id": "school_status",
+        "pattern": "FieldEquals",
+        "parameters": {
+          "field": "status",
+          "value": "active"
+        }
+      }
+    ]
+  },
+  "add_1km": {
+    "status": "conflict",
+    "conflicts": [
+      "hospital_access",
+      "hospital_new"
+    ],
+    "changed": [
+      "hospital_new"
+    ],
+    "instances": [
+      {
+        "id": "hospital_access",
+        "pattern": "WithinDistanceOfAnyFeature",
+        "parameters": {
+          "origin": "school_point",
+          "target": "hospitals",
+          "metric": "euclidean_m",
+          "threshold_m": 1000
+        }
+      },
+      {
+        "id": "hospital_new",
+        "pattern": "BeyondDistanceOfEveryFeature",
+        "parameters": {
+          "origin": "school_point",
+          "target": "hospitals",
+          "metric": "euclidean_m",
+          "threshold_m": 1000
+        }
+      },
+      {
+        "id": "river_clearance",
+        "pattern": "WithinDistanceOfFeature",
+        "parameters": {
+          "origin": "school_point",
+          "target": "main_river",
+          "metric": "euclidean_m",
+          "threshold_m": 500
+        }
+      },
+      {
+        "id": "school_status",
+        "pattern": "FieldEquals",
+        "parameters": {
+          "field": "status",
+          "value": "active"
+        }
+      }
+    ]
+  },
+  "replace_2km": {
+    "status": "ok",
+    "conflicts": [],
+    "changed": [
+      "hospital_access"
+    ],
+    "instances": [
+      {
+        "id": "hospital_access",
+        "pattern": "BeyondDistanceOfEveryFeature",
+        "parameters": {
+          "origin": "school_point",
+          "target": "hospitals",
+          "metric": "euclidean_m",
+          "threshold_m": 2000
+        }
+      },
+      {
+        "id": "river_clearance",
+        "pattern": "WithinDistanceOfFeature",
+        "parameters": {
+          "origin": "school_point",
+          "target": "main_river",
+          "metric": "euclidean_m",
+          "threshold_m": 500
+        }
+      },
+      {
+        "id": "school_status",
+        "pattern": "FieldEquals",
+        "parameters": {
+          "field": "status",
+          "value": "active"
+        }
+      }
+    ]
+  }
+}

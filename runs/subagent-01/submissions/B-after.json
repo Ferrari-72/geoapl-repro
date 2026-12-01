@@ -1,0 +1,28 @@
+{
+  "rules": {
+    "flood_clearance": {
+      "origin": "boundary",
+      "destination": "flood_polygon",
+      "metric": "euclidean_m",
+      "threshold_m": 500
+    },
+    "road_access": {
+      "origin": "centroid",
+      "destination": "road_line",
+      "metric": "euclidean_m",
+      "threshold_m": 300
+    }
+  },
+  "filter_inputs": {
+    "clearance": "flood_clearance",
+    "access": "road_access"
+  },
+  "exclude_intersecting_parcels": true,
+  "affected": [
+    "flood_clearance",
+    "candidate_filter",
+    "map.svg",
+    "candidates.csv",
+    "report.md"
+  ]
+}
